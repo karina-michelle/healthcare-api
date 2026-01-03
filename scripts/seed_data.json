@@ -1,0 +1,184 @@
+[
+  {
+    "patient_mrn": "patient--001",
+    "patient_first_name": "John",
+    "patient_last_name": "Smith",
+    "patient_dob": "1965-03-15",
+    "note_text": "SOAP Note - Encounter Date: 2024-01-10\nS: 59-year-old male presents for routine BP check. Reports occasional headaches in the morning. Denies chest pain or SOB. Patient admits to stopping Lisinopril 2 months ago because he \"felt fine.\" He expresses understanding of the need for medication but struggles with adherence.\nO:\nVitals: BP 162/98 mmHg, HR 82, Wt 215 lbs. CV: RRR, no murmurs. Ext: 1+ pitting edema b/l.\nA: Essential Hypertension, uncontrolled secondary to non-compliance.\nP: 1. Restart Lisinopril 20mg PO daily. 2. Add HCTZ 12.5mg PO daily. 3. Ordered CMP, Lipid panel. 4. Strict counseling on medication adherence. 5. Return in 4 weeks for BP check."
+  },
+  {
+    "patient_mrn": "patient--001",
+    "patient_first_name": "John",
+    "patient_last_name": "Smith",
+    "patient_dob": "1965-03-15",
+    "note_text": "SOAP Note - Encounter Date: 2024-02-07\nS: 59-year-old male presents for follow-up BP check. Reports improved compliance with Lisinopril and HCTZ, taking medications daily for the past 4 weeks. Headaches have significantly decreased. Denies any new symptoms or side effects from medications.\nO:\nVitals: BP 138/86 mmHg, HR 75, Wt 212 lbs. CV: RRR, no murmurs. Ext: No edema. Labs from 2024-01-12 reviewed, WNL with mild dyslipidemia.\nA: 1. Essential Hypertension, improved control. 2. Dyslipidemia.\nP: 1. Continue Lisinopril 20mg PO daily, HCTZ 12.5mg PO daily. 2. Initiate Atorvastatin 20mg PO daily for dyslipidemia. 3. Continue lifestyle modifications. 4. Return in 3 months for repeat BP check and lab review."
+  },
+  {
+    "patient_mrn": "patient--002",
+    "patient_first_name": "Maria",
+    "patient_last_name": "Rodriguez",
+    "patient_dob": "1980-07-22",
+    "note_text": "SOAP Note - Encounter Date: 2024-03-05\nS: 43-year-old female presents for routine Type 2 Diabetes follow-up. Reports good medication adherence but admits to occasional sugary snacks, especially on weekends. Denies polyuria, polydipsia, or blurry vision. Feels generally well.\nO:\nVitals: BP 128/78 mmHg, HR 70, Wt 185 lbs. A1C last checked 3 months ago was 7.5%. Foot exam: intact sensation, no ulcers. Fundoscopic exam: no retinopathy.\nA: 1. Type 2 Diabetes Mellitus, suboptimally controlled. 2. Obesity.\nP: 1. Continue Metformin 1000mg BID. 2. Discussed dietary modifications and importance of limiting sugary foods. 3. Refer to diabetes educator for nutrition counseling. 4. Order repeat A1C, CMP, Lipid panel. 5. Return in 3 months."
+  },
+  {
+    "patient_mrn": "patient--003",
+    "patient_first_name": "David",
+    "patient_last_name": "Lee",
+    "patient_dob": "1995-11-01",
+    "note_text": "SOAP Note - Encounter Date: 2024-04-12\nS: 28-year-old male presents with 3 days of worsening cough, sore throat, and nasal congestion. Reports feeling fatigued but denies fever. Symptoms are impacting his sleep. He has tried OTC cold medications with minimal relief.\nO:\nVitals: T 99.2 F, BP 118/76 mmHg, HR 88, O2 Sat 98% RA. HEENT: Erythematous pharynx, clear nasal discharge. Lungs: Clear to auscultation b/l. No lymphadenopathy.\nA: Acute Viral Upper Respiratory Infection.\nP: 1. Symptomatic management: rest, hydration, saline nasal spray, acetaminophen/ibuprofen for discomfort. 2. Advised to avoid close contact and wash hands frequently. 3. Return if symptoms worsen, develop high fever, or experience shortness of breath. No antibiotics prescribed."
+  },
+  {
+    "patient_mrn": "patient--004",
+    "patient_first_name": "Susan",
+    "patient_last_name": "Jones",
+    "patient_dob": "1950-01-10",
+    "note_text": "SOAP Note - Encounter Date: 2024-05-20\nS: 74-year-old female presents with chronic bilateral knee pain, worse on the right, exacerbated by walking and stairs. Reports constant dull ache that has worsened over the past 6 months. She is requesting a steroid injection for relief, as NSAIDs only offer temporary improvement.\nO:\nVitals: BP 130/80 mmHg, HR 72. Musculoskeletal: Bilateral knee crepitus, tenderness along medial joint line, right > left. Mild effusion on right knee. Range of motion slightly limited due to pain. Gait antalgic.\nA: 1. Osteoarthritis, bilateral knees, severe right. 2. Chronic pain syndrome.\nP: 1. Discussed risks and benefits of corticosteroid injection. 2. Administered right knee corticosteroid injection (Dexamethasone 8mg + Lidocaine 2% 4mL). 3. Continue physical therapy. 4. Consider orthopedic referral if pain persists or worsens after injection. 5. Return PRN for pain."
+  },
+  {
+    "patient_mrn": "patient--005",
+    "patient_first_name": "Michael",
+    "patient_last_name": "Brown",
+    "patient_dob": "1972-04-20",
+    "note_text": "SOAP Note - Encounter Date: 2024-06-01\nS: 52-year-old male presents with new onset depressive symptoms for the past 3 months following a job loss. Reports low mood, anhedonia, difficulty sleeping, and poor concentration. Denies suicidal ideation but feels hopeless. He has never experienced this before.\nO:\nVitals: BP 120/78 mmHg, HR 70. Appearance: Appears fatigued, subdued affect. Mental Status Exam: Speech slow, thought content negative, able to maintain conversation. PHQ-9 score: 20 (severe depression).\nA: Major Depressive Disorder, single episode, severe.\nP: 1. Initiate Sertraline 50mg PO daily. 2. Counseling on medication side effects and expected timeline for improvement. 3. Refer to psychotherapy. 4. Safety plan discussed; patient denies suicidal ideation but instructed to contact emergency services if thoughts arise. 5. Follow-up in 6 weeks to assess medication efficacy and side effects."
+  },
+  {
+    "patient_mrn": "patient--005",
+    "patient_first_name": "Michael",
+    "patient_last_name": "Brown",
+    "patient_dob": "1972-04-20",
+    "note_text": "SOAP Note - Encounter Date: 2024-07-13\nS: 52-year-old male presents for follow-up regarding depressive symptoms. Reports slight improvement in mood but still experiencing anhedonia and sleep disturbances. States he is tolerating Sertraline 50mg daily well, with no significant side effects. Continues with psychotherapy sessions weekly.\nO:\nVitals: BP 122/80 mmHg, HR 72. Appearance: Improved affect compared to previous visit. Mental Status Exam: Speech normal rate, thought content slightly more positive. PHQ-9 score: 14 (moderate depression).\nA: 1. Major Depressive Disorder, partial response to treatment. 2. Insomnia.\nP: 1. Increase Sertraline to 100mg PO daily. 2. Continue psychotherapy. 3. Prescribed Trazodone 50mg PRN for sleep. 4. Reinforce importance of routine and self-care. 5. Follow-up in 8 weeks to re-evaluate symptoms and medication efficacy."
+  },
+  {
+    "patient_mrn": "patient--006",
+    "patient_first_name": "Emily",
+    "patient_last_name": "White",
+    "patient_dob": "1999-09-05",
+    "note_text": "SOAP Note - Encounter Date: 2024-08-01\nS: 24-year-old female presents for annual physical exam. Reports feeling generally healthy with no acute complaints. Denies chronic medical conditions or regular medications. Exercises regularly and maintains a balanced diet. Up-to-date on immunizations.\nO:\nVitals: BP 110/70 mmHg, HR 68, Wt 130 lbs. General: NAD. HEENT: Normocephalic, atraumatic, clear oropharynx. Lungs: CTA b/l. CV: RRR. Abdomen: Soft, non-tender, no organomegaly. Skin: Clear. GYN: PAP smear deferred as per guidelines (last one 2 years ago).\nA: 1. Healthy young adult. 2. Well-woman exam.\nP: 1. Continue healthy lifestyle. 2. Counseling on age-appropriate screenings and contraception options if desired. 3. Advised on recommended immunizations (e.g., Tdap booster if due). 4. Return for next annual physical in 1 year."
+  },
+  {
+    "patient_mrn": "patient--007",
+    "patient_first_name": "Robert",
+    "patient_last_name": "Green",
+    "patient_dob": "1960-12-03",
+    "note_text": "SOAP Note - Encounter Date: 2024-09-15\nS: 63-year-old male presents for follow-up regarding intermittent chest pain. Pain is described as a mild pressure, mostly with exertion, radiating to the left arm. It is relieved by rest. He has a family history of coronary artery disease. Previous EKG and initial cardiac enzymes were normal.\nO:\nVitals: BP 135/85 mmHg, HR 78. CV: RRR, S1/S2 normal, no murmurs/rubs/gallops. Lungs: CTA b/l. Physical exam unremarkable. Previous labs (Lipid panel, CBC, CMP) from one week prior reviewed, all WNL except for slightly elevated LDL.\nA: 1. Atypical chest pain, likely exertional angina. 2. Hyperlipidemia.\nP: 1. Continue Aspirin 81mg daily. 2. Initiate Atorvastatin 40mg daily for hyperlipidemia. 3. Referral to Cardiology for further evaluation, including possible stress test. 4. Advised to seek immediate medical attention for acute, severe, or persistent chest pain. 5. Return after Cardiology workup is complete."
+  },
+  {
+    "patient_mrn": "patient--007",
+    "patient_first_name": "Robert",
+    "patient_last_name": "Green",
+    "patient_dob": "1960-12-03",
+    "note_text": "SOAP Note - Encounter Date: 2024-10-25\nS: 63-year-old male presents for follow-up after cardiology consultation. He reports undergoing a treadmill stress test which was negative for inducible ischemia. His chest pain has been less frequent since starting Atorvastatin. He continues to take Aspirin daily. Denies any new symptoms.\nO:\nVitals: BP 130/82 mmHg, HR 75. CV: RRR, no murmurs. Lungs: CTA b/l. Cardiology note reviewed: negative stress test, concluded low probability of CAD. Patient tolerating medications well.\nA: 1. Atypical chest pain, non-cardiac etiology likely. 2. Hyperlipidemia, controlled.\nP: 1. Continue Aspirin 81mg daily and Atorvastatin 40mg daily. 2. Advised to continue exercise and healthy diet. 3. Reassurance provided regarding chest pain etiology. 4. Return to clinic in 6 months for routine follow-up or sooner if new symptoms arise."
+  },
+  {
+    "patient_mrn": "patient--008",
+    "patient_first_name": "Anna",
+    "patient_last_name": "Kim",
+    "patient_dob": "1988-02-14",
+    "note_text": "SOAP Note - Encounter Date: 2024-01-20\nS: 36-year-old female presents with an acute migraine headache, which started yesterday afternoon. Describes severe throbbing pain on the left side of her head, associated with photophobia, phonophobia, and nausea. She took OTC ibuprofen with minimal relief. This is a typical presentation for her migraines.\nO:\nVitals: BP 115/75 mmHg, HR 80. HEENT: No signs of acute infection. Neuro: CN II-XII intact, motor/sensory normal, DTRs 2+ and symmetric. No focal neurological deficits. Patient appears uncomfortable due to headache.\nA: Acute Migraine Headache without Aura.\nP: 1. Prescribed Sumatriptan 50mg PO, one tablet at onset of headache, may repeat in 2 hours if needed. 2. Advised to rest in a dark, quiet room. 3. Discussed importance of identifying and avoiding triggers. 4. Return PRN for acute exacerbations or if considering preventive therapy."
+  },
+  {
+    "patient_mrn": "patient--009",
+    "patient_first_name": "Thomas",
+    "patient_last_name": "Davis",
+    "patient_dob": "1955-06-28",
+    "note_text": "SOAP Note - Encounter Date: 2024-02-28\nS: 68-year-old male presents for follow-up regarding Benign Prostatic Hyperplasia (BPH) symptoms. Reports mild improvement in urinary flow and reduced nocturia since starting Tamsulosin 0.4mg daily three months ago. Still experiences occasional urgency. Denies dysuria or hematuria.\nO:\nVitals: BP 140/88 mmHg, HR 65. Abdomen: Soft, non-tender. Digital Rectal Exam: Prostate symmetrically enlarged, smooth, non-tender, no nodules. Urinalysis negative.\nA: Benign Prostatic Hyperplasia, improved symptoms.\nP: 1. Continue Tamsulosin 0.4mg PO daily. 2. Discussed lifestyle modifications (e.g., limiting fluid intake before bed, avoiding caffeine/alcohol). 3. PSA drawn today. 4. Consider adding a 5-alpha reductase inhibitor if symptoms worsen. 5. Return in 6 months for routine follow-up and PSA review."
+  },
+  {
+    "patient_mrn": "patient--010",
+    "patient_first_name": "Jessica",
+    "patient_last_name": "Miller",
+    "patient_dob": "1990-10-17",
+    "note_text": "SOAP Note - Encounter Date: 2024-03-22\nS: 33-year-old female presents with seasonal allergy symptoms, including sneezing, runny nose, and itchy eyes, which have been ongoing for the past 2 weeks. Symptoms are worse when outdoors. She has tried OTC antihistamines with limited success. No fever or body aches.\nO:\nVitals: BP 110/70 mmHg, HR 72. HEENT: Mild conjunctival injection b/l, watery nasal discharge, turbinates boggy. Pharynx clear. Lungs: CTA b/l. No lymphadenopathy.\nA: Seasonal Allergic Rhinitis.\nP: 1. Prescribed Fluticasone nasal spray, 2 sprays per nostril daily. 2. Advised to continue OTC antihistamines (e.g., Loratadine) as needed. 3. Environmental controls discussed (e.g., closing windows, showering after outdoor activities). 4. Return PRN if symptoms do not improve or worsen."
+  },
+  {
+    "patient_mrn": "patient--011",
+    "patient_first_name": "Daniel",
+    "patient_last_name": "Wilson",
+    "patient_dob": "1940-08-09",
+    "note_text": "SOAP Note - Encounter Date: 2024-04-05\nS: 83-year-old male presents after a mechanical fall at home two days ago. Reports tripping over a rug and landing on his left side. Experienced temporary dizziness but denies loss of consciousness or head injury. Now reports mild pain in his left hip and shoulder. He lives alone.\nO:\nVitals: BP 145/90 mmHg, HR 70. General: Alert and oriented x3. Musculoskeletal: Mild tenderness over left greater trochanter and left deltoid, no deformity or crepitus. ROM of hip and shoulder full but mildly painful. Neuro: No focal deficits. GCS 15.\nA: 1. Left hip contusion. 2. Left shoulder contusion. 3. History of fall.\nP: 1. Acetaminophen for pain, ice to affected areas. 2. Ordered X-rays of left hip and left shoulder to rule out fracture. 3. Discussed fall prevention strategies (rug removal, adequate lighting, grab bars). 4. Referral to physical therapy for balance assessment. 5. Follow-up after X-ray results and PT evaluation."
+  },
+  {
+    "patient_mrn": "patient--012",
+    "patient_first_name": "Sophia",
+    "patient_last_name": "Garcia",
+    "patient_dob": "1978-03-01",
+    "note_text": "SOAP Note - Encounter Date: 2024-05-10\nS: 46-year-old female presents for routine hypothyroidism check. Reports feeling a bit more fatigued lately and has gained 5 pounds over the past 3 months despite no significant dietary changes. She is compliant with her Levothyroxine 100mcg daily. Denies constipation or cold intolerance.\nO:\nVitals: BP 118/76 mmHg, HR 68, Wt 165 lbs. General: No obvious signs of hypothyroidism. Thyroid: Non-palpable, no nodules. Skin: Warm, dry.\nA: Hypothyroidism, suboptimally controlled.\nP: 1. Ordered TSH and Free T4 levels. 2. Advised to continue current Levothyroxine dose until lab results are reviewed. 3. Discussed potential for dose adjustment. 4. Return in 2 weeks to discuss lab results and plan. 5. Reinforced healthy diet and regular exercise."
+  },
+  {
+    "patient_mrn": "patient--012",
+    "patient_first_name": "Sophia",
+    "patient_last_name": "Garcia",
+    "patient_dob": "1978-03-01",
+    "note_text": "SOAP Note - Encounter Date: 2024-05-24\nS: 46-year-old female presents to review recent lab results for hypothyroidism. She reports no change in symptoms since the last visit. She is eager to find out if a medication adjustment is needed. Continues to take Levothyroxine as prescribed.\nO:\nVitals: BP 119/75 mmHg, HR 69. Labs from 2024-05-10: TSH 7.2 mIU/L (High), Free T4 1.1 ng/dL (Mid-normal). Impression consistent with under-replacement of thyroid hormone.\nA: Hypothyroidism, inadequate dose.\nP: 1. Increase Levothyroxine to 112mcg PO daily. 2. Educated patient on proper timing of medication (empty stomach, 30-60 mins before food/other meds). 3. Repeat TSH and Free T4 in 6-8 weeks to confirm new dose efficacy. 4. Return in 8 weeks for lab review."
+  },
+  {
+    "patient_mrn": "patient--013",
+    "patient_first_name": "William",
+    "patient_last_name": "Martinez",
+    "patient_dob": "1968-05-25",
+    "note_text": "SOAP Note - Encounter Date: 2024-06-15\nS: 56-year-old male presents with acute onset severe pain and swelling in his right great toe, which started suddenly last night. Describes the pain as excruciating and unable to bear weight. Denies recent injury or trauma. He consumed alcohol and shellfish at a dinner party two nights ago. He has a history of similar episodes in the past.\nO:\nVitals: T 99.5 F, BP 138/85 mmHg, HR 85. Musculoskeletal: Right great toe is erythematous, warm, exquisitely tender, and swollen. Limited range of motion due to pain. No signs of infection (e.g., cellulitis).\nA: Acute Gout Flare, right great toe.\nP: 1. Prescribed Indomethacin 50mg TID for 5-7 days. 2. Prescribed Colchicine 1.2mg now, then 0.6mg in 1 hour. 3. Counseling on dietary triggers (alcohol, shellfish, red meat). 4. Consider initiating allopurinol once acute flare resolves and uric acid levels are checked. 5. Return PRN for uncontrolled pain or for chronic management discussion."
+  },
+  {
+    "patient_mrn": "patient--014",
+    "patient_first_name": "Olivia",
+    "patient_last_name": "Taylor",
+    "patient_dob": "2002-01-20",
+    "note_text": "SOAP Note - Encounter Date: 2024-07-01\nS: 22-year-old female presents for contraception counseling. She is in a stable relationship and is sexually active, seeking a reliable birth control method. Denies significant medical history. No family history of blood clots. She prefers a method that is easy to use and effective.\nO:\nVitals: BP 110/68 mmHg, HR 70. General: Healthy female. GYN: Pelvic exam deferred. Breast exam deferred. LMP: 2024-06-18. Urine pregnancy test: Negative.\nA: Request for contraception.\nP: 1. Discussed various contraception options including oral contraceptive pills, IUDs, implant, and depo-shot, including efficacy, risks, and benefits. 2. Patient expressed interest in combined oral contraceptive pills (COCs). 3. Prescribed monophasic COC, start with first day of next period. 4. Counseling on proper usage and potential side effects. 5. Return in 3 months for follow-up to assess tolerability."
+  },
+  {
+    "patient_mrn": "patient--015",
+    "patient_first_name": "James",
+    "patient_last_name": "Moore",
+    "patient_dob": "1985-12-11",
+    "note_text": "SOAP Note - Encounter Date: 2024-08-08\nS: 38-year-old male presents with new onset low back pain that began two days ago after lifting a heavy box. Describes the pain as a dull ache in the lumbar region, worse with bending and lifting. Denies radiation to legs, numbness, or weakness. He has tried OTC pain relievers with limited success.\nO:\nVitals: BP 125/78 mmHg, HR 70. Musculoskeletal: Lumbar spine with mild paravertebral muscle spasm. Tenderness to palpation in lumbar region. Straight leg raise negative b/l. Neuro: Motor, sensory, and reflexes intact in lower extremities. Gait normal.\nA: Acute Lumbar Strain.\nP: 1. Prescribed Cyclobenzaprine 5mg PO TID for muscle spasms for 7 days. 2. Advised rest from aggravating activities, apply heat/ice, continue OTC NSAIDs as needed. 3. Education on proper lifting techniques and back ergonomics. 4. Return in 1 week if no improvement or if symptoms worsen (e.g., leg pain, numbness/tingling)."
+  },
+  {
+    "patient_mrn": "patient--016",
+    "patient_first_name": "Patricia",
+    "patient_last_name": "Hall",
+    "patient_dob": "1953-09-03",
+    "note_text": "SOAP Note - Encounter Date: 2024-09-01\nS: 70-year-old female presents for follow-up after completing a 10-day course of Amoxicillin for community-acquired pneumonia. Reports significant improvement in cough and shortness of breath. Denies fever or chills. She feels much stronger and has resumed light activities. She completed the full course of antibiotics.\nO:\nVitals: T 98.6 F, BP 130/75 mmHg, HR 72, O2 Sat 97% RA. Lungs: Clear to auscultation b/l, no crackles or wheezes. General: Appears comfortable, no respiratory distress. CXR from 2024-08-15 showed right lower lobe infiltrate.\nA: Community-Acquired Pneumonia, resolving.\nP: 1. Continue gradual increase in activity. 2. Encouraged deep breathing exercises. 3. Follow-up CXR in 6 weeks to confirm resolution of infiltrate. 4. Discussed importance of influenza and pneumococcal vaccinations. 5. Return PRN for any new or worsening respiratory symptoms."
+  },
+  {
+    "patient_mrn": "patient--016",
+    "patient_first_name": "Patricia",
+    "patient_last_name": "Hall",
+    "patient_dob": "1953-09-03",
+    "note_text": "SOAP Note - Encounter Date: 2024-10-15\nS: 70-year-old female presents for follow-up after pneumonia and review of repeat CXR. Reports feeling completely recovered from the pneumonia, with no lingering cough or fatigue. She is back to her usual activity level. She received her flu shot last week. Denies any new concerns.\nO:\nVitals: T 98.4 F, BP 128/76 mmHg, HR 70, O2 Sat 98% RA. Lungs: Clear to auscultation b/l. Follow-up CXR from 2024-10-01 reviewed, showing complete resolution of right lower lobe infiltrate. Patient appears well.\nA: 1. Community-Acquired Pneumonia, resolved. 2. History of pneumonia, discharged from acute care.\nP: 1. No further antibiotics or specific follow-up needed for pneumonia. 2. Reinforced importance of annual flu vaccine and updated pneumococcal vaccine. 3. Continue healthy lifestyle. 4. Return for annual physical in 6 months."
+  },
+  {
+    "patient_mrn": "patient--017",
+    "patient_first_name": "Charles",
+    "patient_last_name": "Clark",
+    "patient_dob": "1970-02-08",
+    "note_text": "SOAP Note - Encounter Date: 2024-11-01\nS: 54-year-old male presents with chronic heartburn symptoms, occurring most days for the past 6 months, usually after meals and at night. Reports a burning sensation in his chest and occasional regurgitation. He has tried OTC antacids with temporary relief. Denies difficulty swallowing or weight loss.\nO:\nVitals: BP 130/80 mmHg, HR 75. Abdomen: Soft, non-tender, non-distended, no guarding. Lungs: CTA b/l. HEENT: Oropharynx clear, no signs of irritation. No epigastric tenderness.\nA: Gastroesophageal Reflux Disease (GERD).\nP: 1. Prescribed Omeprazole 20mg PO daily, 30 minutes before breakfast for 8 weeks. 2. Counseling on lifestyle modifications: avoiding trigger foods (spicy, fatty, acidic), elevating head of bed, eating smaller meals, avoiding eating close to bedtime. 3. Return in 8 weeks to assess symptom improvement and discuss long-term management. 4. Consider endoscopy if no improvement or alarm symptoms develop."
+  },
+  {
+    "patient_mrn": "patient--018",
+    "patient_first_name": "Linda",
+    "patient_last_name": "Lewis",
+    "patient_dob": "1962-07-07",
+    "note_text": "SOAP Note - Encounter Date: 2024-12-05\nS: 61-year-old female presents with new onset intermittent dizziness for the past 3 weeks. Describes it as a spinning sensation, lasting seconds to minutes, often triggered by head movements. Denies lightheadedness, syncope, hearing changes, or tinnitus. No recent head trauma or new medications.\nO:\nVitals: BP 120/70 mmHg, HR 68. Neuro: CN II-XII intact, no nystagmus at rest. Dix-Hallpike maneuver deferred today due to patient's current comfort. Romberg negative. Cerebellar exam WNL. Cardiac: RRR, no murmurs. Carotid bruits absent.\nA: Benign Paroxysmal Positional Vertigo (BPPV), likely. R/O other causes of dizziness.\nP: 1. Instructed on Epley maneuver for potential BPPV if symptoms persist or recur. 2. Ordered a complete blood count (CBC), comprehensive metabolic panel (CMP), and TSH to rule out metabolic or endocrine causes. 3. Advised to avoid sudden head movements. 4. Return in 2 weeks with lab results for re-evaluation or sooner if symptoms worsen."
+  },
+  {
+    "patient_mrn": "patient--019",
+    "patient_first_name": "Joseph",
+    "patient_last_name": "Young",
+    "patient_dob": "1983-04-18",
+    "note_text": "SOAP Note - Encounter Date: 2024-01-25\nS: 41-year-old male presents with worsening acne over the past 3 months, primarily on his face and back. Reports increased breakouts with painful cysts and pustules, leading to self-consciousness. He has tried OTC washes and creams with no significant improvement. Denies new medications or major diet changes.\nO:\nVitals: BP 128/78 mmHg, HR 72. Skin: Numerous comedones, papules, pustules, and a few cystic lesions on the forehead, cheeks, and upper back. No signs of secondary infection. Skin appears oily.\nA: Moderate-to-Severe Acne Vulgaris.\nP: 1. Prescribed Doxycycline 100mg PO daily for 8 weeks. 2. Prescribed Tretinoin cream 0.025% nightly. 3. Counseling on proper skin hygiene and potential for sun sensitivity with Doxycycline. 4. Advised to avoid harsh scrubbing. 5. Return in 8 weeks to assess treatment response and discuss potential for long-term topical therapy."
+  },
+  {
+    "patient_mrn": "patient--020",
+    "patient_first_name": "Nancy",
+    "patient_last_name": "King",
+    "patient_dob": "1945-11-29",
+    "note_text": "SOAP Note - Encounter Date: 2024-02-19\nS: 78-year-old female presents with concerns about progressive hearing loss, which she feels has worsened significantly over the past year. Reports difficulty understanding conversations, especially in noisy environments, and often asks people to repeat themselves. Denies ear pain, discharge, or tinnitus. Her family has also noted her hearing decline.\nO:\nVitals: BP 140/85 mmHg, HR 68. HEENT: Bilateral tympanic membranes clear, no cerumen impaction or signs of infection. Weber test lateralizes to right, Rinne test AC>BC b/l. Gross hearing assessment reveals difficulty with whispered words b/l. Neuro: Cranial nerves intact.\nA: Age-related Sensorineural Hearing Loss, bilateral.\nP: 1. Referral to Audiology for comprehensive audiometry and hearing aid evaluation. 2. Counseling on communication strategies (e.g., face-to-face, reducing background noise). 3. Rule out treatable causes like cerumen impaction or middle ear effusion. 4. Return after audiology evaluation to discuss findings and management plan."
+  },
+  {
+    "patient_mrn": "patient--021",
+    "patient_first_name": "Peter",
+    "patient_last_name": "Wright",
+    "patient_dob": "1975-03-20",
+    "note_text": "SOAP Note - Encounter Date: 2024-03-10\nS: 49-year-old male presents for a pre-operative physical prior to scheduled knee arthroscopy. Reports overall good health, with no acute complaints. He has well-controlled hypertension and takes Lisinopril daily. Denies any recent infections, chest pain, or shortness of breath.\nO:\nVitals: BP 132/84 mmHg, HR 70, O2 Sat 98% RA. CV: RRR, no murmurs. Lungs: CTA b/l. Abdomen: Soft, non-tender. EKG reviewed from 6 months ago, normal sinus rhythm. Labs reviewed, all WNL for surgery. Surgical site (right knee) appears clean, no skin breakdown.\nA: 1. Pre-operative clearance for right knee arthroscopy. 2. Essential Hypertension, well-controlled.\nP: 1. Cleared for elective surgery. 2. Advised to continue Lisinopril up to the morning of surgery. 3. Instructed on post-operative pain management expectations. 4. Return for follow-up post-surgery as needed."
+  }
+]
