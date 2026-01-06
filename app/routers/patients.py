@@ -1,17 +1,17 @@
-from datetime import date
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
-from app.database import get_db
-from app.models.patient import Patient
-from app.models.note import PatientNote
-from app.schemas.patient import (
-    PatientCreate,
-    PatientUpdate,
-    PatientResponse,
-    PaginatedPatientResponse,
-)
+
 from app.config import get_settings
-from app.services.summary import generate_summary, SummaryServiceError
+from app.database import get_db
+from app.models.note import PatientNote
+from app.models.patient import Patient
+from app.schemas.patient import (
+    PaginatedPatientResponse,
+    PatientCreate,
+    PatientResponse,
+    PatientUpdate,
+)
+from app.services.summary import SummaryServiceError, generate_summary
 
 router = APIRouter(prefix="/patients", tags=["patients"])
 
@@ -22,7 +22,7 @@ def list_patients(
     last_name: str | None = None,
     skip: int = Query(0, ge=0, description="Records to skip (Offset)"),
     limit: int = Query(10, ge=1, le=100, description="Records to return (Page Size)"),
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
 ):
     query = db.query(Patient)
     if first_name:
@@ -51,10 +51,19 @@ def get_patient(mrn: str, db: Session = Depends(get_db)):
 
 @router.post("/", response_model=PatientResponse, status_code=201)
 def create_patient(patient: PatientCreate, db: Session = Depends(get_db)):
+    existing = db.query(Patient).filter(Patient.mrn == patient.mrn).first()
+    if existing:
+        raise HTTPException(
+            status_code=409, detail="Patient with this MRN already exists"
+        )
     db_patient = Patient(**patient.model_dump())
-    db.add(db_patient)
-    db.commit()
-    db.refresh(db_patient)
+    try:
+        db.add(db_patient)
+        db.commit()
+        db.refresh(db_patient)
+    except Exception:
+        db.rollback()
+        raise
     return db_patient
 
 
@@ -68,8 +77,12 @@ def update_patient(mrn: str, patient: PatientUpdate, db: Session = Depends(get_d
     for field, value in update_data.items():
         setattr(db_patient, field, value)
 
-    db.commit()
-    db.refresh(db_patient)
+    try:
+        db.commit()
+        db.refresh(db_patient)
+    except Exception:
+        db.rollback()
+        raise
     return db_patient
 
 
@@ -79,8 +92,12 @@ def delete_patient(mrn: str, db: Session = Depends(get_db)):
     if not db_patient:
         raise HTTPException(status_code=404, detail="Patient not found")
 
-    db.delete(db_patient)
-    db.commit()
+    try:
+        db.delete(db_patient)
+        db.commit()
+    except Exception:
+        db.rollback()
+        raise
 
 
 @router.get("/{mrn}/summary")
@@ -111,7 +128,7 @@ def get_patient_summary(mrn: str, db: Session = Depends(get_db)):
     try:
         summary = generate_summary(prompt, settings)
     except SummaryServiceError as e:
-        raise HTTPException(status_code=503, detail=str(e))
+        raise HTTPException(status_code=503, detail=str(e)) from e
 
     return {
         "patient_header": {

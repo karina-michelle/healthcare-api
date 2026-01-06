@@ -1,6 +1,8 @@
-from pydantic import BaseModel
 from datetime import date, datetime
 from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict
+
 
 class PatientBase(BaseModel):
     mrn: str
@@ -20,12 +22,11 @@ class PatientUpdate(BaseModel):
 
 
 class PatientResponse(PatientBase):
+    model_config = ConfigDict(from_attributes=True)
+
     id: UUID
     created_at: datetime
     updated_at: datetime | None = None
-
-    class Config:
-        from_attributes = True
 
 
 class PaginatedPatientResponse(BaseModel):

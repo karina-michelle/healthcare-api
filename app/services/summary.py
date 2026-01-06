@@ -1,6 +1,7 @@
-from google import genai
-import openai
 import anthropic
+import openai
+from google import genai
+
 from app.config import Settings
 
 
@@ -17,6 +18,8 @@ def generate_summary(prompt: str, settings: Settings) -> str:
         response = client.models.generate_content(
             model="gemini-2.5-flash", contents=prompt
         )
+        if not response.text:
+            raise SummaryServiceError("Empty response from Gemini API")
         return response.text
 
     if settings.openai_api_key:
@@ -25,6 +28,8 @@ def generate_summary(prompt: str, settings: Settings) -> str:
             model="gpt-4o-mini",
             messages=[{"role": "user", "content": prompt}],
         )
+        if not response.choices or not response.choices[0].message.content:
+            raise SummaryServiceError("Empty response from OpenAI API")
         return response.choices[0].message.content
 
     if settings.anthropic_api_key:
@@ -34,6 +39,8 @@ def generate_summary(prompt: str, settings: Settings) -> str:
             max_tokens=1024,
             messages=[{"role": "user", "content": prompt}],
         )
+        if not response.content or not response.content[0].text:
+            raise SummaryServiceError("Empty response from Anthropic API")
         return response.content[0].text
 
     raise SummaryServiceError(

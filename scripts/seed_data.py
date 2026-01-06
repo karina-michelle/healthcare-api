@@ -7,20 +7,18 @@ Usage:
     python scripts/seed_data.py --regenerate # Force regenerate JSON file
 """
 
-from datetime import datetime
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
 
-from google import genai
-import openai
 import anthropic
+import openai
+from google import genai
 
 from app.config import get_settings
-from app.database import SessionLocal, engine
+from app.database import Base, SessionLocal, engine
 from app.models import Patient, PatientNote
-from app.database import Base
-
 
 SEED_DATA_FILE = Path(__file__).parent / "seed_data.json"
 

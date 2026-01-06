@@ -1,9 +1,10 @@
-from sqlalchemy import Column, Integer, String, Text, Date, DateTime, ForeignKey
+import uuid6
+from sqlalchemy import Column, Date, DateTime, ForeignKey, String, Text
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
+
 from app.database import Base
-import uuid6
 
 
 class PatientNote(Base):
@@ -19,5 +20,5 @@ class PatientNote(Base):
     patient = relationship("Patient", back_populates="patient_notes")
 
     @property
-    def patient_mrn(self) -> str:
+    def patient_mrn(self) -> str | None:
         return self.patient.mrn if self.patient else None

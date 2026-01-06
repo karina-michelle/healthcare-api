@@ -1,5 +1,6 @@
 from fastapi import FastAPI
-from app.routers import patients_router, notes_router
+
+from app.routers import notes_router, patients_router
 
 app = FastAPI(
     title="Healthcare API",

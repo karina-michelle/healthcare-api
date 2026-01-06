@@ -1,9 +1,11 @@
-from sqlalchemy import Column, Integer, String, Date, DateTime
+import uuid6
+from sqlalchemy import Column, Date, DateTime, String
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
+
 from app.database import Base
-import uuid6
+
 
 class Patient(Base):
     __tablename__ = "patients"

@@ -1,6 +1,7 @@
-from pydantic import BaseModel
 from datetime import date, datetime
 from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict
 
 
 class PatientNoteBase(BaseModel):
@@ -11,15 +12,19 @@ class PatientNoteBase(BaseModel):
 
 class PatientNoteCreate(PatientNoteBase):
     patient_id: UUID
-    pass
 
 
 class PatientNoteResponse(PatientNoteBase):
+    model_config = ConfigDict(from_attributes=True)
+
     id: UUID
     patient_id: UUID
     created_at: datetime
-
     patient_mrn: str | None = None
 
-    class Config:
-        from_attributes = True
+
+class PaginatedNoteResponse(BaseModel):
+    items: list[PatientNoteResponse]
+    total: int
+    page: int
+    page_size: int
